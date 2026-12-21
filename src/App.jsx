@@ -1,6 +1,6 @@
 
 import "./App.css";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Link } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import AboutUs from "./components/AboutUs";
 import ProductList from "./components/ProductList";
@@ -17,9 +17,9 @@ function Home() {
           Discover beautiful plants for your home.
         </p>
 
-        <a href="/plants" className="get-started">
+        <Link to="/plants" className="get-started">
           Get Started
-        </a>
+        </Link>
       </div>
 
       <AboutUs />
