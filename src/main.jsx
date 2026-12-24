@@ -10,7 +10,13 @@ import "./index.css";
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <Provider store={store}>
-      <BrowserRouter basename="/green-oasis">
+      <BrowserRouter
+        basename={
+          window.location.pathname.startsWith('/green-oasis')
+            ? '/green-oasis'
+            : '/'
+        }
+      >
         <App />
       </BrowserRouter>
     </Provider>
