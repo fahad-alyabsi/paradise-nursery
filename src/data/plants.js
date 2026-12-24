@@ -6,7 +6,7 @@ const plants = [
     name: "Snake Plant",
     category: "Indoor Plants",
     price: 25,
-    image: "https://images.unsplash.com/photo-1593691509543-c55fb32e5cee?w=400",
+    image: "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=400",
     description: "An easy-care indoor plant that improves your space."
   },
   {
@@ -22,7 +22,7 @@ const plants = [
     name: "Peace Lily",
     category: "Indoor Plants",
     price: 30,
-    image: "https://images.unsplash.com/photo-1593691509543-c55fb32e5cee?w=400",
+    image: "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=400",
     description: "A beautiful plant with elegant white flowers."
   },
   {

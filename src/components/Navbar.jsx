@@ -13,7 +13,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <Link to="/" className="nav-logo">
-        Paradise Nursery
+        Green Oasis
       </Link>
 
       <div className="nav-links">

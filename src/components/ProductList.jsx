@@ -17,7 +17,7 @@ function ProductList() {
     <div className="products-page">
       <div className="products-header">
         <h1>Our Beautiful Plants</h1>
-        <p>Bring nature into your home with Paradise Nursery.</p>
+        <p>Bring nature into your home with Green Oasis.</p>
       </div>
 
       {categories.map((category) => (

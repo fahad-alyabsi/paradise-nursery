@@ -10,7 +10,7 @@ function Home() {
   return (
     <div className="home-page">
       <div className="home-content">
-        <h1>Paradise Nursery</h1>
+        <h1>Green Oasis</h1>
 
         <p>
           Where Green Meets Serenity.

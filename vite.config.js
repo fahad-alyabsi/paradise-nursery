@@ -8,6 +8,6 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: '/paradise-nursery/',
+  base: '/Green-Oasis/',
 
 })

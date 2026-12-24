@@ -1,8 +1,8 @@
 
-# Paradise Nursery
+# Green Oasis
 
 ## Project Description
-Paradise Nursery is an online plant shopping application built with React.
+Green Oasis is an online plant shopping application built with React.
 
 Users can browse different categories of houseplants, view product details, add plants to their shopping cart, manage quantities, and calculate the total price.
 
@@ -33,4 +33,4 @@ npm run dev
 ```
 
 ## Project Name
-Paradise Nursery Shopping Application
+Green Oasis Shopping Application

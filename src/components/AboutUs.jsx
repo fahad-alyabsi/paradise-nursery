@@ -2,10 +2,10 @@
 function AboutUs() {
   return (
     <section className="about-section">
-      <h1>About Paradise Nursery</h1>
+      <h1>About Green Oasis</h1>
 
       <p>
-        Paradise Nursery is your destination for beautiful indoor
+        Green Oasis is your destination for beautiful indoor
         and outdoor plants. We believe plants bring life, beauty,
         and positive energy into every space.
       </p>
